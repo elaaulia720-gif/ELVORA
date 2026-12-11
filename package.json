@@ -1,0 +1,12 @@
+{
+  "name": "elvora-inventory",
+  "version": "2026.001",
+  "description": "ELVORA – Elegant Inventory & Trading Management",
+  "author": "Ela Aulia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js"
+  }
+}
+

@@ -1,0 +1,684 @@
+{
+  "meta": {
+    "name": "ELVORA",
+    "fullName": "ELVORA – Elegant Inventory & Trading Management",
+    "author": "Ela Aulia",
+    "version": "2026.001"
+  },
+  "suppliers": [
+    {
+      "id": "SUP-001",
+      "kode": "SUP-001",
+      "nama": "PT Nusantara Elektronik Sejahtera",
+      "kontak": "Budi Santoso",
+      "telepon": "021-5550192",
+      "email": "order@nusantara-elektronik.co.id",
+      "alamat": "Jl. Mangga Dua Raya No. 45, Jakarta Pusat"
+    },
+    {
+      "id": "SUP-002",
+      "kode": "SUP-002",
+      "nama": "PT Sinar Aksesoris Teknologi",
+      "kontak": "Dewi Lestari",
+      "telepon": "031-8432110",
+      "email": "sales@sinartek.id",
+      "alamat": "Jl. Basuki Rahmat No. 88, Surabaya"
+    },
+    {
+      "id": "SUP-003",
+      "kode": "SUP-003",
+      "nama": "CV Prima Office Supplies",
+      "kontak": "Hendra Wijaya",
+      "telepon": "022-4209871",
+      "email": "cs@primaoffice.co.id",
+      "alamat": "Jl. Asia Afrika No. 112, Bandung"
+    },
+    {
+      "id": "SUP-004",
+      "kode": "SUP-004",
+      "nama": "UD Karya Mandiri Jaringan",
+      "kontak": "Arif Rahman",
+      "telepon": "024-7612340",
+      "email": "arif@karyamandiri.net",
+      "alamat": "Jl. Pandanaran No. 29, Semarang"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUS-001",
+      "kode": "CUS-001",
+      "nama": "Toko Maju Jaya Digital",
+      "kontak": "Andi Kurniawan",
+      "telepon": "021-6298811",
+      "email": "pembelian@majujayadigital.id",
+      "alamat": "Jl. Gajah Mada No. 19, Jakarta Barat"
+    },
+    {
+      "id": "CUS-002",
+      "kode": "CUS-002",
+      "nama": "PT Cipta Solusi Bisnis",
+      "kontak": "Nadia Putri",
+      "telepon": "021-5314409",
+      "email": "procurement@ciptasolusi.co.id",
+      "alamat": "BSD Green Office Park Blok C2, Tangerang"
+    },
+    {
+      "id": "CUS-003",
+      "kode": "CUS-003",
+      "nama": "CV Anugerah Kreatif",
+      "kontak": "Dimas Saputra",
+      "telepon": "0274-512908",
+      "email": "dimas@anugerahkreatif.id",
+      "alamat": "Jl. Kaliurang KM 6, Yogyakarta"
+    },
+    {
+      "id": "CUS-004",
+      "kode": "CUS-004",
+      "nama": "Koperasi Sejahtera Bersama",
+      "kontak": "Ratna Sari",
+      "telepon": "021-8890123",
+      "email": "logistik@koperasisejahtera.org",
+      "alamat": "Jl. Ahmad Yani No. 74, Bekasi"
+    }
+  ],
+  "items": [
+    {
+      "id": "BRG-001",
+      "kode": "BRG-001",
+      "nama": "Laptop Bisnis Pro 14\"",
+      "kategori": "Elektronik",
+      "satuan": "Unit",
+      "hargaBeli": 7800000,
+      "hargaJual": 9250000,
+      "hargaJualUpdatedAt": "2026-12-01",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 8,
+      "stokMinimum": 5,
+      "stok": 14
+    },
+    {
+      "id": "BRG-002",
+      "kode": "BRG-002",
+      "nama": "Monitor IPS 24\" Full HD",
+      "kategori": "Elektronik",
+      "satuan": "Unit",
+      "hargaBeli": 1650000,
+      "hargaJual": 2100000,
+      "hargaJualUpdatedAt": "2026-12-01",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 10,
+      "stokMinimum": 6,
+      "stok": 13
+    },
+    {
+      "id": "BRG-003",
+      "kode": "BRG-003",
+      "nama": "Keyboard Mekanikal Wireless",
+      "kategori": "Aksesoris IT",
+      "satuan": "Pcs",
+      "hargaBeli": 380000,
+      "hargaJual": 520000,
+      "hargaJualUpdatedAt": "2026-12-01",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 15,
+      "stokMinimum": 8,
+      "stok": 15
+    },
+    {
+      "id": "BRG-004",
+      "kode": "BRG-004",
+      "nama": "Mouse Ergonomis Silent",
+      "kategori": "Aksesoris IT",
+      "satuan": "Pcs",
+      "hargaBeli": 145000,
+      "hargaJual": 225000,
+      "hargaJualUpdatedAt": "2026-12-01",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 12,
+      "stokMinimum": 10,
+      "stok": 8
+    },
+    {
+      "id": "BRG-005",
+      "kode": "BRG-005",
+      "nama": "Printer Laser Monokrom",
+      "kategori": "Perlengkapan Kantor",
+      "satuan": "Unit",
+      "hargaBeli": 2150000,
+      "hargaJual": 2680000,
+      "hargaJualUpdatedAt": "2026-12-01",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 5,
+      "stokMinimum": 4,
+      "stok": 2
+    },
+    {
+      "id": "BRG-006",
+      "kode": "BRG-006",
+      "nama": "Kertas HVS A4 80gsm",
+      "kategori": "Perlengkapan Kantor",
+      "satuan": "Rim",
+      "hargaBeli": 48000,
+      "hargaJual": 62000,
+      "hargaJualUpdatedAt": "2026-12-02",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 40,
+      "stokMinimum": 25,
+      "stok": 60
+    },
+    {
+      "id": "BRG-007",
+      "kode": "BRG-007",
+      "nama": "SSD NVMe 1TB Gen4",
+      "kategori": "Aksesoris IT",
+      "satuan": "Unit",
+      "hargaBeli": 920000,
+      "hargaJual": 1240000,
+      "hargaJualUpdatedAt": "2026-12-02",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 6,
+      "stokMinimum": 5,
+      "stok": 6
+    },
+    {
+      "id": "BRG-008",
+      "kode": "BRG-008",
+      "nama": "Router Wi-Fi 6 Dual Band",
+      "kategori": "Elektronik",
+      "satuan": "Unit",
+      "hargaBeli": 640000,
+      "hargaJual": 850000,
+      "hargaJualUpdatedAt": "2026-12-02",
+      "hargaJualUpdatedBy": "Aurelia Wijaya",
+      "stokAwal": 4,
+      "stokMinimum": 4,
+      "stok": 0
+    }
+  ],
+  "priceSettings": [
+    {
+      "id": "HJ-202612-001",
+      "nomor": "HJ-202612-001",
+      "tanggal": "2026-12-01",
+      "petugas": "Aurelia Wijaya",
+      "catatan": "Penetapan harga jual standar katalog periode Desember 2026",
+      "items": [
+        {
+          "itemId": "BRG-001",
+          "kode": "BRG-001",
+          "nama": "Laptop Bisnis Pro 14\"",
+          "satuan": "Unit",
+          "hargaBeli": 7800000,
+          "hargaJualLama": 9100000,
+          "hargaJualBaru": 9250000,
+          "selisih": 150000
+        },
+        {
+          "itemId": "BRG-002",
+          "kode": "BRG-002",
+          "nama": "Monitor IPS 24\" Full HD",
+          "satuan": "Unit",
+          "hargaBeli": 1650000,
+          "hargaJualLama": 2050000,
+          "hargaJualBaru": 2100000,
+          "selisih": 50000
+        },
+        {
+          "itemId": "BRG-003",
+          "kode": "BRG-003",
+          "nama": "Keyboard Mekanikal Wireless",
+          "satuan": "Pcs",
+          "hargaBeli": 380000,
+          "hargaJualLama": 500000,
+          "hargaJualBaru": 520000,
+          "selisih": 20000
+        },
+        {
+          "itemId": "BRG-004",
+          "kode": "BRG-004",
+          "nama": "Mouse Ergonomis Silent",
+          "satuan": "Pcs",
+          "hargaBeli": 145000,
+          "hargaJualLama": 210000,
+          "hargaJualBaru": 225000,
+          "selisih": 15000
+        },
+        {
+          "itemId": "BRG-005",
+          "kode": "BRG-005",
+          "nama": "Printer Laser Monokrom",
+          "satuan": "Unit",
+          "hargaBeli": 2150000,
+          "hargaJualLama": 2600000,
+          "hargaJualBaru": 2680000,
+          "selisih": 80000
+        }
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "HJ-202612-002",
+      "nomor": "HJ-202612-002",
+      "tanggal": "2026-12-02",
+      "petugas": "Aurelia Wijaya",
+      "catatan": "Penyesuaian harga jual perlengkapan kantor, SSD, & router",
+      "items": [
+        {
+          "itemId": "BRG-006",
+          "kode": "BRG-006",
+          "nama": "Kertas HVS A4 80gsm",
+          "satuan": "Rim",
+          "hargaBeli": 48000,
+          "hargaJualLama": 60000,
+          "hargaJualBaru": 62000,
+          "selisih": 2000
+        },
+        {
+          "itemId": "BRG-007",
+          "kode": "BRG-007",
+          "nama": "SSD NVMe 1TB Gen4",
+          "satuan": "Unit",
+          "hargaBeli": 920000,
+          "hargaJualLama": 1200000,
+          "hargaJualBaru": 1240000,
+          "selisih": 40000
+        },
+        {
+          "itemId": "BRG-008",
+          "kode": "BRG-008",
+          "nama": "Router Wi-Fi 6 Dual Band",
+          "satuan": "Unit",
+          "hargaBeli": 640000,
+          "hargaJualLama": 820000,
+          "hargaJualBaru": 850000,
+          "selisih": 30000
+        }
+      ],
+      "createdAt": "2026-12-02T08:30:00.000Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "PO-202612-001",
+      "nomor": "PO-202612-001",
+      "tanggal": "2026-12-01",
+      "supplierId": "SUP-001",
+      "supplierNama": "PT Nusantara Elektronik Sejahtera",
+      "petugas": "Raka Pratama",
+      "catatan": "Pengadaan stok perangkat utama awal Desember",
+      "items": [
+        {
+          "itemId": "BRG-001",
+          "kode": "BRG-001",
+          "nama": "Laptop Bisnis Pro 14\"",
+          "satuan": "Unit",
+          "qty": 10,
+          "harga": 7800000,
+          "subtotal": 78000000
+        },
+        {
+          "itemId": "BRG-002",
+          "kode": "BRG-002",
+          "nama": "Monitor IPS 24\" Full HD",
+          "satuan": "Unit",
+          "qty": 12,
+          "harga": 1650000,
+          "subtotal": 19800000
+        }
+      ],
+      "total": 97800000,
+      "createdAt": "2026-12-01T09:15:00.000Z"
+    },
+    {
+      "id": "PO-202612-002",
+      "nomor": "PO-202612-002",
+      "tanggal": "2026-12-03",
+      "supplierId": "SUP-002",
+      "supplierNama": "PT Sinar Aksesoris Teknologi",
+      "petugas": "Raka Pratama",
+      "catatan": "Restok aksesoris input wireless",
+      "items": [
+        {
+          "itemId": "BRG-003",
+          "kode": "BRG-003",
+          "nama": "Keyboard Mekanikal Wireless",
+          "satuan": "Pcs",
+          "qty": 20,
+          "harga": 380000,
+          "subtotal": 7600000
+        },
+        {
+          "itemId": "BRG-004",
+          "kode": "BRG-004",
+          "nama": "Mouse Ergonomis Silent",
+          "satuan": "Pcs",
+          "qty": 25,
+          "harga": 145000,
+          "subtotal": 3625000
+        }
+      ],
+      "total": 11225000,
+      "createdAt": "2026-12-03T10:30:00.000Z"
+    },
+    {
+      "id": "PO-202612-003",
+      "nomor": "PO-202612-003",
+      "tanggal": "2026-12-05",
+      "supplierId": "SUP-003",
+      "supplierNama": "CV Prima Office Supplies",
+      "petugas": "Raka Pratama",
+      "catatan": "Pengadaan printer & kertas kantor",
+      "items": [
+        {
+          "itemId": "BRG-005",
+          "kode": "BRG-005",
+          "nama": "Printer Laser Monokrom",
+          "satuan": "Unit",
+          "qty": 6,
+          "harga": 2150000,
+          "subtotal": 12900000
+        },
+        {
+          "itemId": "BRG-006",
+          "kode": "BRG-006",
+          "nama": "Kertas HVS A4 80gsm",
+          "satuan": "Rim",
+          "qty": 60,
+          "harga": 48000,
+          "subtotal": 2880000
+        }
+      ],
+      "total": 15780000,
+      "createdAt": "2026-12-05T13:45:00.000Z"
+    },
+    {
+      "id": "PO-202612-004",
+      "nomor": "PO-202612-004",
+      "tanggal": "2026-12-07",
+      "supplierId": "SUP-001",
+      "supplierNama": "PT Nusantara Elektronik Sejahtera",
+      "petugas": "Raka Pratama",
+      "catatan": "Tambahan unit laptop & SSD NVMe",
+      "items": [
+        {
+          "itemId": "BRG-001",
+          "kode": "BRG-001",
+          "nama": "Laptop Bisnis Pro 14\"",
+          "satuan": "Unit",
+          "qty": 5,
+          "harga": 7800000,
+          "subtotal": 39000000
+        },
+        {
+          "itemId": "BRG-007",
+          "kode": "BRG-007",
+          "nama": "SSD NVMe 1TB Gen4",
+          "satuan": "Unit",
+          "qty": 10,
+          "harga": 920000,
+          "subtotal": 9200000
+        }
+      ],
+      "total": 48200000,
+      "createdAt": "2026-12-07T11:20:00.000Z"
+    },
+    {
+      "id": "PO-202612-005",
+      "nomor": "PO-202612-005",
+      "tanggal": "2026-12-09",
+      "supplierId": "SUP-004",
+      "supplierNama": "UD Karya Mandiri Jaringan",
+      "petugas": "Raka Pratama",
+      "catatan": "Pengadaan router jaringan & kertas tambahan",
+      "items": [
+        {
+          "itemId": "BRG-008",
+          "kode": "BRG-008",
+          "nama": "Router Wi-Fi 6 Dual Band",
+          "satuan": "Unit",
+          "qty": 8,
+          "harga": 640000,
+          "subtotal": 5120000
+        },
+        {
+          "itemId": "BRG-006",
+          "kode": "BRG-006",
+          "nama": "Kertas HVS A4 80gsm",
+          "satuan": "Rim",
+          "qty": 40,
+          "harga": 48000,
+          "subtotal": 1920000
+        }
+      ],
+      "total": 7040000,
+      "createdAt": "2026-12-09T14:10:00.000Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "SO-202612-001",
+      "nomor": "SO-202612-001",
+      "tanggal": "2026-12-02",
+      "customerId": "CUS-001",
+      "customerNama": "Toko Maju Jaya Digital",
+      "petugas": "Sinta Maharani",
+      "catatan": "Pengiriman paket workstation korporat",
+      "items": [
+        {
+          "itemId": "BRG-001",
+          "kode": "BRG-001",
+          "nama": "Laptop Bisnis Pro 14\"",
+          "satuan": "Unit",
+          "qty": 6,
+          "harga": 9250000,
+          "hargaBeli": 7800000,
+          "subtotal": 55500000
+        },
+        {
+          "itemId": "BRG-002",
+          "kode": "BRG-002",
+          "nama": "Monitor IPS 24\" Full HD",
+          "satuan": "Unit",
+          "qty": 5,
+          "harga": 2100000,
+          "hargaBeli": 1650000,
+          "subtotal": 10500000
+        },
+        {
+          "itemId": "BRG-007",
+          "kode": "BRG-007",
+          "nama": "SSD NVMe 1TB Gen4",
+          "satuan": "Unit",
+          "qty": 6,
+          "harga": 1240000,
+          "hargaBeli": 920000,
+          "subtotal": 7440000
+        }
+      ],
+      "total": 73440000,
+      "createdAt": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "id": "SO-202612-002",
+      "nomor": "SO-202612-002",
+      "tanggal": "2026-12-04",
+      "customerId": "CUS-002",
+      "customerNama": "PT Cipta Solusi Bisnis",
+      "petugas": "Sinta Maharani",
+      "catatan": "Kebutuhan divisi operasional kantor baru",
+      "items": [
+        {
+          "itemId": "BRG-003",
+          "kode": "BRG-003",
+          "nama": "Keyboard Mekanikal Wireless",
+          "satuan": "Pcs",
+          "qty": 12,
+          "harga": 520000,
+          "hargaBeli": 380000,
+          "subtotal": 6240000
+        },
+        {
+          "itemId": "BRG-004",
+          "kode": "BRG-004",
+          "nama": "Mouse Ergonomis Silent",
+          "satuan": "Pcs",
+          "qty": 15,
+          "harga": 225000,
+          "hargaBeli": 145000,
+          "subtotal": 3375000
+        },
+        {
+          "itemId": "BRG-006",
+          "kode": "BRG-006",
+          "nama": "Kertas HVS A4 80gsm",
+          "satuan": "Rim",
+          "qty": 50,
+          "harga": 62000,
+          "hargaBeli": 48000,
+          "subtotal": 3100000
+        }
+      ],
+      "total": 12715000,
+      "createdAt": "2026-12-04T11:40:00.000Z"
+    },
+    {
+      "id": "SO-202612-003",
+      "nomor": "SO-202612-003",
+      "tanggal": "2026-12-06",
+      "customerId": "CUS-003",
+      "customerNama": "CV Anugerah Kreatif",
+      "petugas": "Sinta Maharani",
+      "catatan": "Upgrade ruang studio & jaringan kantor",
+      "items": [
+        {
+          "itemId": "BRG-002",
+          "kode": "BRG-002",
+          "nama": "Monitor IPS 24\" Full HD",
+          "satuan": "Unit",
+          "qty": 4,
+          "harga": 2100000,
+          "hargaBeli": 1650000,
+          "subtotal": 8400000
+        },
+        {
+          "itemId": "BRG-005",
+          "kode": "BRG-005",
+          "nama": "Printer Laser Monokrom",
+          "satuan": "Unit",
+          "qty": 4,
+          "harga": 2680000,
+          "hargaBeli": 2150000,
+          "subtotal": 10720000
+        },
+        {
+          "itemId": "BRG-008",
+          "kode": "BRG-008",
+          "nama": "Router Wi-Fi 6 Dual Band",
+          "satuan": "Unit",
+          "qty": 7,
+          "harga": 850000,
+          "hargaBeli": 640000,
+          "subtotal": 5950000
+        }
+      ],
+      "total": 25070000,
+      "createdAt": "2026-12-06T16:15:00.000Z"
+    },
+    {
+      "id": "SO-202612-004",
+      "nomor": "SO-202612-004",
+      "tanggal": "2026-12-08",
+      "customerId": "CUS-004",
+      "customerNama": "Koperasi Sejahtera Bersama",
+      "petugas": "Sinta Maharani",
+      "catatan": "Order rutin anggota & administrasi",
+      "items": [
+        {
+          "itemId": "BRG-001",
+          "kode": "BRG-001",
+          "nama": "Laptop Bisnis Pro 14\"",
+          "satuan": "Unit",
+          "qty": 3,
+          "harga": 9250000,
+          "hargaBeli": 7800000,
+          "subtotal": 27750000
+        },
+        {
+          "itemId": "BRG-004",
+          "kode": "BRG-004",
+          "nama": "Mouse Ergonomis Silent",
+          "satuan": "Pcs",
+          "qty": 14,
+          "harga": 225000,
+          "hargaBeli": 145000,
+          "subtotal": 3150000
+        },
+        {
+          "itemId": "BRG-006",
+          "kode": "BRG-006",
+          "nama": "Kertas HVS A4 80gsm",
+          "satuan": "Rim",
+          "qty": 30,
+          "harga": 62000,
+          "hargaBeli": 48000,
+          "subtotal": 1860000
+        }
+      ],
+      "total": 32760000,
+      "createdAt": "2026-12-08T09:50:00.000Z"
+    },
+    {
+      "id": "SO-202612-005",
+      "nomor": "SO-202612-005",
+      "tanggal": "2026-12-10",
+      "customerId": "CUS-002",
+      "customerNama": "PT Cipta Solusi Bisnis",
+      "petugas": "Sinta Maharani",
+      "catatan": "Pengadaan tahap 2 proyek cabang Bekasi",
+      "items": [
+        {
+          "itemId": "BRG-003",
+          "kode": "BRG-003",
+          "nama": "Keyboard Mekanikal Wireless",
+          "satuan": "Pcs",
+          "qty": 8,
+          "harga": 520000,
+          "hargaBeli": 380000,
+          "subtotal": 4160000
+        },
+        {
+          "itemId": "BRG-005",
+          "kode": "BRG-005",
+          "nama": "Printer Laser Monokrom",
+          "satuan": "Unit",
+          "qty": 5,
+          "harga": 2680000,
+          "hargaBeli": 2150000,
+          "subtotal": 13400000
+        },
+        {
+          "itemId": "BRG-007",
+          "kode": "BRG-007",
+          "nama": "SSD NVMe 1TB Gen4",
+          "satuan": "Unit",
+          "qty": 4,
+          "harga": 1240000,
+          "hargaBeli": 920000,
+          "subtotal": 4960000
+        },
+        {
+          "itemId": "BRG-008",
+          "kode": "BRG-008",
+          "nama": "Router Wi-Fi 6 Dual Band",
+          "satuan": "Unit",
+          "qty": 5,
+          "harga": 850000,
+          "hargaBeli": 640000,
+          "subtotal": 4250000
+        }
+      ],
+      "total": 26770000,
+      "createdAt": "2026-12-10T14:35:00.000Z"
+    }
+  ]
+}
